@@ -12,13 +12,22 @@ hide:
 
 :fontawesome-solid-inbox: Personal Email: [xcpan [dot] mail [at] gmail [dot] com](mailto:xcpan.mail@gmail.com)
 
-<span style=font-size:2em;">[:academicons-google-scholar:](https://scholar.google.com/citations?hl=en&user=9wh9VXIAAAAJ&view_op=list_works&sortby=pubdate) [:academicons-semantic-scholar:](https://www.semanticscholar.org/author/Xichen-Pan/2158877024?sort=pub-date) [:fontawesome-brands-github:](https://github.com/xichenpan) [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/xichenpan/) [:fontawesome-brands-x-twitter:](https://twitter.com/xichen_pan)</span>
+<span style="font-size:2em;">[:academicons-google-scholar:](https://scholar.google.com/citations?hl=en&user=9wh9VXIAAAAJ&view_op=list_works&sortby=pubdate) [:academicons-semantic-scholar:](https://www.semanticscholar.org/author/Xichen-Pan/2158877024?sort=pub-date) [:fontawesome-brands-github:](https://github.com/xichenpan) [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/xichenpan/) [:fontawesome-brands-x-twitter:](https://twitter.com/xichen_pan)</span>
 
 <br>
 
-I am a fourth-year Ph.D. student in Computer Science at [NYU Courant](https://cs.nyu.edu/home/index.html), advised by Prof. [Saining Xie](https://www.sainingxie.com/).  My research interests include developing more controllable generative models and vision-centric multimodal models. I was a Visiting Researcher at Meta AI from 2024 to 2026. I previously interned at the Meta GenAI Emu team (Summer 2024, with Dr. [Ji Hou](https://sekunde.github.io/)), Microsoft Research Asia (2022–2023, with Dr. [Li Dong](http://dong.li/)), Alibaba Group (Fall 2022, with Dr. [Pengda Qin](https://scholar.google.com/citations?user=n7bubTwAAAAJ&hl=en)), and Horizon Robotics (2021–2022, with [Yichen Gong](https://scholar.google.com/citations?user=e3bTLycAAAAJ&hl=en)). Before my Ph.D., I obtained my bachelor’s degree in Computer Science from [Shanghai Jiao Tong University (SJTU)](https://en.sjtu.edu.cn/), where I was advised by Prof. [Zhouhan Lin](https://hantek.github.io/) and received the [Best Thesis Award](http://www.jwc.sjtu.edu.cn/info/1258/11735.htm).
+I am a fourth-year Ph.D. student in Computer Science at [NYU Courant](https://cs.nyu.edu/home/index.html), advised by Prof. [Saining Xie](https://www.sainingxie.com/). I am currently a Research Intern at [AMI Labs](https://amilabs.xyz/).
+
+My research focuses on controllable generative models and vision-centric multimodal models.
+
+From 2024 to 2026, I was a Visiting Researcher at Meta AI. I also interned at Meta GenAI (Emu team, Summer 2024, with Dr. [Ji Hou](https://sekunde.github.io/)), Microsoft Research Asia (2022–2023, with Dr. [Li Dong](http://dong.li/)), Alibaba Group (Fall 2022, with Dr. [Pengda Qin](https://scholar.google.com/citations?user=n7bubTwAAAAJ&hl=en)), and Horizon Robotics (2021–2022, with [Yichen Gong](https://scholar.google.com/citations?user=e3bTLycAAAAJ&hl=en)).
+
+Before my Ph.D., I obtained my bachelor’s degree in Computer Science from [Shanghai Jiao Tong University (SJTU)](https://en.sjtu.edu.cn/), where I was advised by Prof. [Zhouhan Lin](https://hantek.github.io/) and received the [Best Thesis Award](http://www.jwc.sjtu.edu.cn/info/1258/11735.htm).
 
 ## News
+
+=== "2026"
+    [12/2026] Excited to share that I’ve joined [AMI Labs](https://amilabs.xyz/) as a Research Intern!
 
 === "2025"
     [08/2024] Happy to be extended for another year at :fontawesome-brands-meta: Meta AI!
@@ -231,39 +240,45 @@ Sept. 2018 -- June 2022
 
 ## Experience
 
+**[AMI Labs](https://amilabs.xyz/)**
+
+Dec. 2026 – Present
+
+Research Intern
+
 **Meta AI**![Image title](https://github.com/xichenpan/xichenpan.github.io/assets/48356412/fcfb937d-5ee0-4ab1-b475-6c446a581d24){ align=right style="height:5em; border-radius: 0.5em;"}
 
-Sept. 2024 -– Present
+Sept. 2024 – 2026
 
 Visiting Researcher (AI Mentorship Program, 20% part-time)
 
 **Meta GenAI**![Image title](https://github.com/xichenpan/xichenpan.github.io/assets/48356412/fcfb937d-5ee0-4ab1-b475-6c446a581d24){ align=right style="height:5em; border-radius: 0.5em;"}
 
-May. 2024 –- Sept. 2024
+May 2024 – Sept. 2024
 
 Research Scientist Intern
 
 **Microsoft Research Asia**![Image title](images/msra.png){ align=right style="height:5em; border-radius: 0.5em;"}
 
-Dec. 2022 –- Sept. 2023
+Dec. 2022 – Sept. 2023
 
 Research Intern
 
 **Alibaba Group**![Image title](images/alibaba.png){ align=right style="height:5em; border-radius: 0.5em;"}
 
-Sept. 2022 –- Dec. 2022
+Sept. 2022 – Dec. 2022
 
 Research Intern
 
 **Horizon Robotics**![Image title](images/horizon.png){ align=right style="height:5em; border-radius: 0.5em;"}
 
-Apr. 2021 –- July 2022
+Apr. 2021 – July 2022
 
 Research Intern
 
 **John Hopcroft Center for Computer Science, Shanghai Jiao Tong University**![Image title](images/favicon.png){ align=right style="height:5em; border-radius: 0.5em;"}
 
-Apr. 2021 –- June 2022
+Apr. 2021 – June 2022
 
 Research Intern
 
