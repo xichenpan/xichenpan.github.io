@@ -16,12 +16,12 @@ hide:
 
 <br>
 
-I am a fourth-year Ph.D. student in Computer Science at [NYU Courant](https://cs.nyu.edu/home/index.html), advised by Prof. [Saining Xie](https://www.sainingxie.com/). I am currently a Research Intern at :custom-ami: [AMI Labs](https://amilabs.xyz/). My research focuses on controllable generative models and vision-centric multimodal models. From 2024 to 2026, I was a Visiting Researcher at Meta AI. I also interned at Meta GenAI (Emu team, Summer 2024, with Dr. [Ji Hou](https://sekunde.github.io/)), Microsoft Research Asia (2022–2023, with Dr. [Li Dong](http://dong.li/)), Alibaba Group (Fall 2022, with Dr. [Pengda Qin](https://scholar.google.com/citations?user=n7bubTwAAAAJ&hl=en)), and Horizon Robotics (2021–2022, with [Yichen Gong](https://scholar.google.com/citations?user=e3bTLycAAAAJ&hl=en)). Before my Ph.D., I obtained my bachelor’s degree in Computer Science from [Shanghai Jiao Tong University (SJTU)](https://en.sjtu.edu.cn/), where I was advised by Prof. [Zhouhan Lin](https://hantek.github.io/) and received the [Best Thesis Award](http://www.jwc.sjtu.edu.cn/info/1258/11735.htm).
+I am a fourth-year Ph.D. student in Computer Science at [NYU Courant](https://cs.nyu.edu/home/index.html), advised by Prof. [Saining Xie](https://www.sainingxie.com/). I am currently a Research Intern at :custom-ami: AMI Labs. My research focuses on controllable generative models and vision-centric multimodal models. From 2024 to 2026, I was a Visiting Researcher at Meta AI. I also interned at Meta GenAI (Emu team, Summer 2024, with Dr. [Ji Hou](https://sekunde.github.io/)), Microsoft Research Asia (2022–2023, with Dr. [Li Dong](http://dong.li/)), Alibaba Group (Fall 2022, with Dr. [Pengda Qin](https://scholar.google.com/citations?user=n7bubTwAAAAJ&hl=en)), and Horizon Robotics (2021–2022, with [Yichen Gong](https://scholar.google.com/citations?user=e3bTLycAAAAJ&hl=en)). Before my Ph.D., I obtained my bachelor’s degree in Computer Science from [Shanghai Jiao Tong University (SJTU)](https://en.sjtu.edu.cn/), where I was advised by Prof. [Zhouhan Lin](https://hantek.github.io/) and received the [Best Thesis Award](http://www.jwc.sjtu.edu.cn/info/1258/11735.htm).
 
 ## News
 
 === "2026"
-    [12/2026] Excited to share that I’ve joined :custom-ami: [AMI Labs](https://amilabs.xyz/) as a Research Intern!
+    [12/2026] Excited to share that I’ve joined :custom-ami: AMI Labs as a Research Intern!
 
 === "2025"
     [08/2024] Happy to be extended for another year at :fontawesome-brands-meta: Meta AI!
@@ -234,7 +234,7 @@ Sept. 2018 -- June 2022
 
 ## Experience
 
-**[AMI Labs](https://amilabs.xyz/)**![AMI Labs](images/ami.svg){ align=right style="height:5em; border-radius: 0.5em;"}
+**AMI Labs**![AMI Labs](images/ami.svg){ align=right style="height:5em; border-radius: 0.5em;"}
 
 Dec. 2026 – Present
 
