@@ -24,7 +24,7 @@ I am a fourth-year Ph.D. student in Computer Science at [NYU Courant](https://cs
     [12/2026] Excited to share that I’ve joined :custom-ami: AMI Labs as a Research Intern!
 
 === "2025"
-    [08/2024] Happy to be extended for another year at :fontawesome-brands-meta: Meta AI!
+    [08/2025] Happy to be extended for another year at :fontawesome-brands-meta: Meta AI!
 
 === "2024"
     [07/2024] I will join :fontawesome-brands-meta: Meta AI New York office as a Visiting Researcher (2024-2025 AI Mentorship Program, 20% part-time) in 2024 Fall.
